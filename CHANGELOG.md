@@ -4,6 +4,16 @@
 
 * **deps:** bump node from 26.13.1-alpine to 26.14.0-alpine ([8d26f6b](https://github.com/forge-for-gitea/template-semantic-release/commit/8d26f6b77689c4474ad926ae10b8d4dc8c18d132))
 
+### Documentation
+
+* **changelog:** auto-update CHANGELOG.md ([6602b33](https://github.com/forge-for-gitea/template-semantic-release/commit/6602b33af678c551134306f465c128f135cc476d))
+
+## [1.3.4](https://github.com/forge-for-gitea/template-semantic-release/compare/v1.3.3...v1.3.4) (2026-12-12)
+
+### Build System
+
+* **deps:** bump node from 26.13.1-alpine to 26.14.0-alpine ([8d26f6b](https://github.com/forge-for-gitea/template-semantic-release/commit/8d26f6b77689c4474ad926ae10b8d4dc8c18d132))
+
 ## [1.3.3](https://github.com/forge-for-gitea/template-semantic-release/compare/v1.3.2...v1.3.3) (2026-11-20)
 
 ### Build System
