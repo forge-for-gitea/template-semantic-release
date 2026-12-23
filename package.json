@@ -2,7 +2,7 @@
   "name": "app",
   "devDependencies": {
     "@forge-for-gitea/semantic-release-gitea": "^1.2.0",
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/git": "^11.0.1",
     "conventional-changelog-conventionalcommits": "^9.3.1",
     "conventional-changelog-writer": "^9.3.0",
